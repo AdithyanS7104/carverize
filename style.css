@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:Georgia, 'Times New Roman', Times, serif 
+
+}
+
+body {
+  background-color: black;
+  background-image: linear-gradient(to right,rgb(0, 0, 0),rgb(0, 0, 0),rgb(0, 0, 0));
+}
+
+.home {
+  width: 100%;
+  height: 100vh;         
+  object-fit: cover;     
+  display: block;
+}
+
+#nav {
+  position: absolute;   
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;          
+  background: rgba(154, 142, 142, 0.3);
+  color: rgb(255, 255, 255);
+}
+
+#nav .nav-link{
+    color: rgb(255, 255, 255);
+    font-size: 18px; 
+}
+#nav .navbar-brand{
+  color: rgb(255, 251, 251);
+  font-size: 30px; 
+  margin-left: 30px;
+  font-weight: 700;
+}
+#button{
+  margin-left: 45%;
+  margin-top: -50%;
+  background-color: rgb(255, 255, 255);
+  box-shadow: 5px 5px 6px rgb(62, 62, 62);
+}
+#button:hover{
+  background-color: rgb(0, 0, 0);
+}
+.header-h2{
+  text-align: center;
+  margin-top: -40%;
+  margin-left: 50%;
+  font-style: italic;
+  color: rgb(255, 255, 255);
+  font-weight: 600;
+}
+.input{
+  margin-top: 10px;
+  text-align: center;
+  margin-left: 25%;
+}
+#main{
+  margin-top: 35%;
+}
+.main-h2{
+  text-align: center;
+  color: white;
+}
+.cards{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 40px;
+}
+#button-2{
+  margin-left: 45%;
+  margin-top: 50px;
+}
+.spcl{
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+.pics{
+  margin: 0px 70px;
+}
+.tiruvathira{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 70px;
+}
+.tour{
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.link{
+  text-decoration: none;
+  color: black;
+  font-size: 17px;
+  margin-left: 25%;
+  color: rgb(54, 54, 55);
+}
+.link:hover{
+  color: rgb(236, 235, 235);
+}
+.link2{
+  color: rgb(64, 64, 65);
+  font-size: 20px;
+}
+.link2:hover{
+  color: white;
+}
+.carousel-item{
+    border-image-width: 400px;
+    width: 400px;
+    height:250px ;
+    object-fit: cover;
+}
+
+
+/*  */
+.card-img-container {
+  position: relative;
+  border: 1px solid #ccc;   /* same border as other images */
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.card-img-container img {
+  width: 100%;
+  height: 200px;       /* same height as other cards */
+  object-fit: cover;
+  display: block;
+}
+
+.card-img-container .overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* center text */
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent overlay */
+  color: white;
+  padding: 10px 20px; 
+  text-align: center;
+  opacity: 0;           /* hide overlay initially */
+  transition: opacity 0.3s ease;
+}
+
+.card-img-container:hover .overlay {
+  opacity: 1;           /* show overlay on hover */
+}
+
+/* Default styles for large screens */
+body {
+  font-size: 18px;
+  background-color: white;
+}
+
+/* For devices with max-width 900px (tablets) */
+@media (max-width: 900px) {
+  body {
+    font-size: 16px;
+    background-color: lightgray;
+  }
+}
+
+/* For devices with max-width 600px (phones) */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+    background-color: beige;
+  }
+}
